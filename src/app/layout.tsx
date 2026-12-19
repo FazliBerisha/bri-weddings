@@ -29,11 +29,13 @@ export const metadata: Metadata = {
     description,
     type: 'website',
     locale: 'en_US',
+    images: [{ url: '/og.png' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: `${STUDIO_NAME} — Wedding Photography & Film`,
     description,
+    images: ['/og.png'],
   },
 };
 
