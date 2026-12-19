@@ -1,6 +1,6 @@
-# Juniper Lane — Wedding Photography & Film
+# Bri's Weddings — Wedding Photography & Content Creation
 
-Marketing site for a wedding photography and film studio. Built with Next.js 16 App Router, TypeScript, and Tailwind CSS 4.
+Marketing site for Brizo & Sabrina's wedding photography and content creation studio. Built with Next.js 16 App Router, TypeScript, and Tailwind CSS 4.
 
 ---
 
@@ -25,8 +25,8 @@ npm start        # serve the production build
 | `hero` | Eyebrow, h1, body paragraph, button labels, booking badge |
 | `recentWeddings` | Gallery items (captions, scenes, and optional real photo paths) |
 | `featuredFilm` | Film section heading, meta line, and copy |
-| `packages` | Photography, Film, and The pairing cards — including prices |
-| `team` | Roles, names, bios, and photo paths for both photographers |
+| `packages` | Photography, Content Creation, and The pairing cards — including prices |
+| `team` | Roles, names, bios, and photo paths for Brizo and Sabrina |
 | `socialStrip` | Instagram handle and the six tile scenes |
 | `testimonial` | The pullquote and attribution |
 | `inquire` | Heading, body, and the interest dropdown options |
@@ -60,11 +60,11 @@ Place the file under `public/gallery/` (or any path under `public/`). When `imag
 Replace the files at:
 
 ```
-public/team/lead.jpg    — lead photographer
-public/team/second.jpg  — second shooter
+public/team/lead.jpg    — Brizo (lead photographer)
+public/team/second.jpg  — Sabrina (content creator)
 ```
 
-The lead photo is zoomed in (`scale(1.45)`, `transform-origin: 56% 22%`) to frame the face — adjust those values in `src/components/sections/MeetTheTeam.tsx` if the new photo needs a different crop.
+Brizo's photo is zoomed in (`scale(1.6)`, `transform-origin: 56% 22%`) to frame her face — adjust those values in `src/components/sections/Hero.tsx` and `src/components/sections/MeetTheTeam.tsx` if the new photo needs a different crop.
 
 ---
 
@@ -94,7 +94,7 @@ The inquiry route has a clearly marked `TODO` for the scheduling API call, right
 The name is a single constant at the top of `src/content/site.ts`:
 
 ```ts
-export const STUDIO_NAME = 'Juniper Lane';
+export const STUDIO_NAME = "Bri's Weddings";
 ```
 
 Change it once and it updates the logo, page `<title>`, Open Graph tags, and footer automatically.
@@ -103,11 +103,13 @@ Change it once and it updates the logo, page `<title>`, Open Graph tags, and foo
 
 ## Deploying to Vercel
 
+The repo is connected to Vercel — every push to `main` triggers a new deployment automatically. To deploy manually:
+
 ```bash
 npx vercel
 ```
 
-The site is fully static-first. The only server-rendered route is `/api/inquiry`. No special build config is needed beyond setting your environment variables in the Vercel dashboard.
+The only server-rendered route is `/api/inquiry`. No special build config is needed beyond setting environment variables in the Vercel dashboard.
 
 ---
 
@@ -131,6 +133,6 @@ src/
     site.ts             — single source of truth for all copy and content
 public/
   team/
-    lead.jpg
-    second.jpg
+    lead.jpg            — Brizo
+    second.jpg          — Sabrina
 ```
