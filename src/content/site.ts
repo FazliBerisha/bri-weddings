@@ -1,4 +1,4 @@
-export const STUDIO_NAME = "Bri's Weddings";
+export const STUDIO_NAME = 'Birdie & Rose Photography';
 
 export const nav = [
   { label: 'Portfolio', href: '#work' },
@@ -9,12 +9,12 @@ export const nav = [
 ] as const;
 
 export const hero = {
-  eyebrow: 'Wedding photography & film',
-  h1Line1: 'Your whole day,',
+  eyebrow: 'Photography & content creation · Conway, SC',
+  h1Line1: 'Every moment,',
   h1Line2: 'kept beautifully.',
-  body: 'Soft light, unhurried moments and films you will actually rewatch. We document weddings the way they felt, not the way they were staged.',
+  body: 'Soft light, unhurried moments and content you will actually rewatch. We document your day the way it felt, not the way it was staged.',
   ctaPrimary: { label: 'Start your inquiry', href: '#inquire' },
-  ctaSecondary: { label: 'See recent weddings', href: '#work' },
+  ctaSecondary: { label: 'See recent events', href: '#work' },
   teamIntro: "Hi, we're Brizo & Sabrina.",
   teamLink: { label: 'Meet the team', href: '#team' },
   bookingBadge: 'Now booking 2027',
@@ -69,7 +69,7 @@ export const packages = [
   {
     name: 'Photography',
     description:
-      'Full-day coverage, a private online gallery and fully edited images, delivered in six weeks.',
+      'Full-event coverage, a private online gallery and fully edited images, delivered in six weeks.',
     price: '[YOUR PRICE]',
     featured: false,
   },
@@ -93,7 +93,7 @@ export const team = {
   eyebrow: 'Meet the team',
   heading: 'Two perspectives, one story.',
   lead: {
-    role: 'Lead photographer',
+    role: 'Lead Photographer',
     name: 'Brizo',
     bio: 'I capture your most meaningful moments through timeless, intentional photography — creating images that feel authentic, effortlessly beautiful, and worth cherishing for generations to come.',
     image: '/team/lead.jpg',
@@ -122,11 +122,12 @@ export const testimonial = {
 export const inquire = {
   eyebrow: 'Inquire',
   heading: 'Is your date still open?',
-  body: 'Tell us when and where. We reply within two days with availability and a gentle next step.',
-  interests: ['Photography', 'Film', 'Photography and film'] as const,
+  body: 'Based in Conway — we serve the Grand Strand, North Myrtle Beach, Surfside Beach, Garden City, Murrell\'s Inlet, Pawleys Island, Litchfield Beach, Aynor, Loris, Little River, Longs, Carolina Forest, Georgetown, Florence, Wilmington NC, and beyond. Tell us your date and we\'ll reply within two days.',
+  interests: ['Photography', 'Photography and content'] as const,
 } as const;
 
 export const footer = {
   copyright: `© ${STUDIO_NAME}`,
+  serviceArea: 'Conway, SC · Myrtle Beach · Grand Strand & surrounding areas',
   links: 'Instagram · Pinterest · hello@[yourstudio].com',
 } as const;

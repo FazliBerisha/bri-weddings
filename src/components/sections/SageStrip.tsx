@@ -1,5 +1,5 @@
 export function SageStrip() {
-  const items = ['Weddings', 'Engagements', 'Elopements', 'Highlight films', 'Destination'];
+  const items = ['Weddings', 'Engagements', 'Birthdays', 'Graduations', 'Corporate', 'Elopements', 'Destination'];
 
   return (
     <div

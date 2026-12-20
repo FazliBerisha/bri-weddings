@@ -19,13 +19,13 @@ const jost = Jost({
 });
 
 const description =
-  'Soft light, unhurried moments and films you will actually rewatch. We document weddings the way they felt, not the way they were staged.';
+  'Soft light, unhurried moments and content you will actually rewatch. We document your day the way it felt, not the way it was staged. Serving Myrtle Beach, Conway, and the Grand Strand.';
 
 export const metadata: Metadata = {
-  title: `${STUDIO_NAME} — Wedding Photography & Film`,
+  title: `${STUDIO_NAME} — Photography & Content Creation`,
   description,
   openGraph: {
-    title: `${STUDIO_NAME} — Wedding Photography & Film`,
+    title: `${STUDIO_NAME} — Photography & Content Creation`,
     description,
     type: 'website',
     locale: 'en_US',
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: `${STUDIO_NAME} — Wedding Photography & Film`,
+    title: `${STUDIO_NAME} — Photography & Content Creation`,
     description,
     images: ['/og.png'],
   },

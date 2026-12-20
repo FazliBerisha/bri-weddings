@@ -1,12 +1,39 @@
+'use client';
+
+import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 import { team } from '@/content/site';
 
 export function MeetTheTeam() {
+  const ref = useRef<HTMLDivElement>(null);
+  const [inView, setInView] = useState(false);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setInView(true);
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.15 }
+    );
+    if (ref.current) observer.observe(ref.current);
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <section id="team" aria-labelledby="team-heading">
-      <div className="wrap py-26">
-        {/* Centered header */}
-        <div className="text-center mb-14">
+      <div className="wrap py-26" ref={ref}>
+        {/* Header */}
+        <div
+          className="text-center mb-14"
+          style={{
+            opacity: inView ? 1 : 0,
+            transform: inView ? 'translateY(0)' : 'translateY(20px)',
+            transition: 'opacity 1s ease, transform 1s ease',
+          }}
+        >
           <p className="eyebrow">{team.eyebrow}</p>
           <h2
             id="team-heading"
@@ -16,10 +43,18 @@ export function MeetTheTeam() {
           </h2>
         </div>
 
-        {/* Two portrait columns */}
         <div className="flex flex-wrap gap-10 items-start justify-center">
-          {/* Lead photographer — larger */}
-          <div className="flex-[1.25_1_340px] min-w-0 max-w-[640px]">
+          {/* Brizo — fades up */}
+          <div
+            className="flex-[1.25_1_240px] min-w-0 max-w-[420px]"
+            style={{
+              opacity: inView ? 1 : 0,
+              transform: inView ? 'translateX(0) rotate(0deg)' : 'translateX(-80px) rotate(-5deg)',
+              transition: inView
+                ? 'opacity 1.1s ease 0.2s, transform 1.3s cubic-bezier(0.34, 1.4, 0.64, 1) 0.2s'
+                : 'none',
+            }}
+          >
             <div
               className="w-full overflow-hidden arch bg-pale-sage relative"
               style={{ aspectRatio: '4 / 5' }}
@@ -37,7 +72,14 @@ export function MeetTheTeam() {
                 }}
               />
             </div>
-            <div className="text-center mt-5">
+            <div
+              className="text-center mt-5"
+              style={{
+                opacity: inView ? 1 : 0,
+                transform: inView ? 'translateY(0)' : 'translateY(10px)',
+                transition: 'opacity 0.8s ease 1.2s, transform 0.8s ease 1.2s',
+              }}
+            >
               <p className="eyebrow" style={{ letterSpacing: '0.2em' }}>
                 {team.lead.role}
               </p>
@@ -50,8 +92,19 @@ export function MeetTheTeam() {
             </div>
           </div>
 
-          {/* Second shooter — smaller */}
-          <div className="flex-[1_1_280px] min-w-0 max-w-[520px]">
+          {/* Sabrina — slides in from right with spring rotation */}
+          <div
+            className="flex-[1_1_200px] min-w-0 max-w-[340px]"
+            style={{
+              opacity: inView ? 1 : 0,
+              transform: inView
+                ? 'translateX(0) rotate(0deg)'
+                : 'translateX(80px) rotate(5deg)',
+              transition: inView
+                ? 'opacity 1.1s ease 0.7s, transform 1.3s cubic-bezier(0.34, 1.4, 0.64, 1) 0.7s'
+                : 'none',
+            }}
+          >
             <div
               className="w-full overflow-hidden arch bg-blush relative"
               style={{ aspectRatio: '4 / 5' }}
@@ -65,7 +118,14 @@ export function MeetTheTeam() {
                 style={{ objectPosition: '52% 26%' }}
               />
             </div>
-            <div className="text-center mt-5">
+            <div
+              className="text-center mt-5"
+              style={{
+                opacity: inView ? 1 : 0,
+                transform: inView ? 'translateY(0)' : 'translateY(10px)',
+                transition: 'opacity 0.8s ease 1.5s, transform 0.8s ease 1.5s',
+              }}
+            >
               <p className="eyebrow" style={{ letterSpacing: '0.2em' }}>
                 {team.second.role}
               </p>

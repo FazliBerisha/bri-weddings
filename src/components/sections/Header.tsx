@@ -8,7 +8,7 @@ export function Header() {
 
   return (
     <header className="bg-cream sticky top-0 z-40 border-b border-pale-sage/50">
-      <div className="wrap flex items-center justify-between gap-4 py-7">
+      <div className="wrap grid grid-cols-[1fr_auto_1fr] items-center gap-4 py-7">
         {/* Logo */}
         <a
           href="#top"
@@ -33,7 +33,7 @@ export function Header() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-3 justify-end">
           {/* Desktop CTA */}
           <a
             href="#inquire"

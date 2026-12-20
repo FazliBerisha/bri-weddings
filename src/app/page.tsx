@@ -19,8 +19,8 @@ export default function Home() {
         <SageStrip />
         <RecentWeddings />
         <FeaturedFilm />
-        <WhatWeOffer />
         <MeetTheTeam />
+        <WhatWeOffer />
         <SocialStrip />
         <Testimonial />
         <InquireSection />

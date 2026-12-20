@@ -13,7 +13,7 @@ export function RecentWeddings() {
             id="work-heading"
             className="m-0 font-serif font-medium text-[46px] text-ink"
           >
-            Recent weddings
+            Recent events
           </h2>
           <a
             href="#work"
