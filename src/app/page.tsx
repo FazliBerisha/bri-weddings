@@ -1,4 +1,5 @@
 import { Header } from '@/components/sections/Header';
+import { SplashScreen } from '@/components/ui/SplashScreen';
 import { Hero } from '@/components/sections/Hero';
 import { SageStrip } from '@/components/sections/SageStrip';
 import { RecentWeddings } from '@/components/sections/RecentWeddings';
@@ -13,6 +14,7 @@ import { Footer } from '@/components/sections/Footer';
 export default function Home() {
   return (
     <>
+      <SplashScreen />
       <Header />
       <main id="main-content">
         <Hero />

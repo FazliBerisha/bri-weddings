@@ -129,5 +129,5 @@ export const inquire = {
 export const footer = {
   copyright: `© ${STUDIO_NAME}`,
   serviceArea: 'Conway, SC · Myrtle Beach · Grand Strand & surrounding areas',
-  links: 'Instagram · Pinterest · hello@[yourstudio].com',
+  links: 'Instagram · Facebook · hello@[yourstudio].com',
 } as const;
